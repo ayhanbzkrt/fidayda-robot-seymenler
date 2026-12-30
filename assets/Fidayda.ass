@@ -1,0 +1,105 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,DejaVu Sans,79,&H001B1620,&H001B1620,&H00EDFAFF,&H801B1432,-1,0,0,0,100,100,0,0,1,5.6,1.7,2,40,40,47,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.00,0:00:06.42,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Aman{\r} bulguru kaynatırlar
+Dialogue: 0,0:00:06.42,0:00:07.47,L,,0,0,0,,Aman {\1c&H2022A4&\3c&H86E6FF&}bulguru{\r} kaynatırlar
+Dialogue: 0,0:00:07.47,0:00:09.77,L,,0,0,0,,Aman bulguru {\1c&H2022A4&\3c&H86E6FF&}kaynatırlar{\r}
+Dialogue: 0,0:00:09.94,0:00:10.45,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Haydi{\r} bulguru kaynatırlar
+Dialogue: 0,0:00:10.45,0:00:11.47,L,,0,0,0,,Haydi {\1c&H2022A4&\3c&H86E6FF&}bulguru{\r} kaynatırlar
+Dialogue: 0,0:00:11.47,0:00:13.56,L,,0,0,0,,Haydi bulguru {\1c&H2022A4&\3c&H86E6FF&}kaynatırlar{\r}
+Dialogue: 0,0:00:14.44,0:00:15.20,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Yüksekte{\r} yaylatırlar
+Dialogue: 0,0:00:15.20,0:00:18.00,L,,0,0,0,,Yüksekte {\1c&H2022A4&\3c&H86E6FF&}yaylatırlar{\r}
+Dialogue: 0,0:00:18.00,0:00:18.42,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Aman{\r} serinde yaylatırlar
+Dialogue: 0,0:00:18.42,0:00:19.20,L,,0,0,0,,Aman {\1c&H2022A4&\3c&H86E6FF&}serinde{\r} yaylatırlar
+Dialogue: 0,0:00:19.20,0:00:21.79,L,,0,0,0,,Aman serinde {\1c&H2022A4&\3c&H86E6FF&}yaylatırlar{\r}
+Dialogue: 0,0:00:21.94,0:00:22.45,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Haydi{\r} bizde âdet böyledir
+Dialogue: 0,0:00:22.45,0:00:23.00,L,,0,0,0,,Haydi {\1c&H2022A4&\3c&H86E6FF&}bizde{\r} âdet böyledir
+Dialogue: 0,0:00:23.00,0:00:23.92,L,,0,0,0,,Haydi bizde {\1c&H2022A4&\3c&H86E6FF&}âdet{\r} böyledir
+Dialogue: 0,0:00:23.92,0:00:25.76,L,,0,0,0,,Haydi bizde âdet {\1c&H2022A4&\3c&H86E6FF&}böyledir{\r}
+Dialogue: 0,0:00:26.00,0:00:26.42,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Aman{\r} bizde âdet böyledir
+Dialogue: 0,0:00:26.42,0:00:27.00,L,,0,0,0,,Aman {\1c&H2022A4&\3c&H86E6FF&}bizde{\r} âdet böyledir
+Dialogue: 0,0:00:27.00,0:00:27.92,L,,0,0,0,,Aman bizde {\1c&H2022A4&\3c&H86E6FF&}âdet{\r} böyledir
+Dialogue: 0,0:00:27.92,0:00:29.57,L,,0,0,0,,Aman bizde âdet {\1c&H2022A4&\3c&H86E6FF&}böyledir{\r}
+Dialogue: 0,0:00:30.47,0:00:31.25,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Güzeli{\r} oynatırlar
+Dialogue: 0,0:00:31.25,0:00:34.00,L,,0,0,0,,Güzeli {\1c&H2022A4&\3c&H86E6FF&}oynatırlar{\r}
+Dialogue: 0,0:00:34.00,0:00:34.42,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Aman{\r} çirkini söyletirler
+Dialogue: 0,0:00:34.42,0:00:35.19,L,,0,0,0,,Aman {\1c&H2022A4&\3c&H86E6FF&}çirkini{\r} söyletirler
+Dialogue: 0,0:00:35.19,0:00:37.78,L,,0,0,0,,Aman çirkini {\1c&H2022A4&\3c&H86E6FF&}söyletirler{\r}
+Dialogue: 0,0:00:37.93,0:00:38.71,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Fidayda{\r} da Ankaralım, fidayda
+Dialogue: 0,0:00:38.71,0:00:39.00,L,,0,0,0,,Fidayda {\1c&H2022A4&\3c&H86E6FF&}da{\r} Ankaralım, fidayda
+Dialogue: 0,0:00:39.00,0:00:39.92,L,,0,0,0,,Fidayda da {\1c&H2022A4&\3c&H86E6FF&}Ankaralım,{\r} fidayda
+Dialogue: 0,0:00:39.92,0:00:41.79,L,,0,0,0,,Fidayda da Ankaralım, {\1c&H2022A4&\3c&H86E6FF&}fidayda{\r}
+Dialogue: 0,0:00:41.97,0:00:42.71,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Gitti{\r} de gelmedi, ne fayda
+Dialogue: 0,0:00:42.71,0:00:42.94,L,,0,0,0,,Gitti {\1c&H2022A4&\3c&H86E6FF&}de{\r} gelmedi, ne fayda
+Dialogue: 0,0:00:42.94,0:00:43.94,L,,0,0,0,,Gitti de {\1c&H2022A4&\3c&H86E6FF&}gelmedi,{\r} ne fayda
+Dialogue: 0,0:00:43.94,0:00:44.25,L,,0,0,0,,Gitti de gelmedi, {\1c&H2022A4&\3c&H86E6FF&}ne{\r} fayda
+Dialogue: 0,0:00:44.25,0:00:45.97,L,,0,0,0,,Gitti de gelmedi, ne {\1c&H2022A4&\3c&H86E6FF&}fayda{\r}
+Dialogue: 0,0:00:45.97,0:00:46.71,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Başını{\r} da yesin anam, bu sevda hayda
+Dialogue: 0,0:00:46.71,0:00:46.95,L,,0,0,0,,Başını {\1c&H2022A4&\3c&H86E6FF&}da{\r} yesin anam, bu sevda hayda
+Dialogue: 0,0:00:46.95,0:00:47.45,L,,0,0,0,,Başını da {\1c&H2022A4&\3c&H86E6FF&}yesin{\r} anam, bu sevda hayda
+Dialogue: 0,0:00:47.45,0:00:47.92,L,,0,0,0,,Başını da yesin {\1c&H2022A4&\3c&H86E6FF&}anam,{\r} bu sevda hayda
+Dialogue: 0,0:00:47.92,0:00:48.19,L,,0,0,0,,Başını da yesin anam, {\1c&H2022A4&\3c&H86E6FF&}bu{\r} sevda hayda
+Dialogue: 0,0:00:48.19,0:00:49.14,L,,0,0,0,,Başını da yesin anam, bu {\1c&H2022A4&\3c&H86E6FF&}sevda{\r} hayda
+Dialogue: 0,0:00:49.14,0:00:50.04,L,,0,0,0,,Başını da yesin anam, bu sevda {\1c&H2022A4&\3c&H86E6FF&}hayda{\r}
+Dialogue: 0,0:00:54.00,0:00:54.42,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Aman{\r} gökte yıldız elli olur
+Dialogue: 0,0:00:54.42,0:00:54.93,L,,0,0,0,,Aman {\1c&H2022A4&\3c&H86E6FF&}gökte{\r} yıldız elli olur
+Dialogue: 0,0:00:54.93,0:00:55.96,L,,0,0,0,,Aman gökte {\1c&H2022A4&\3c&H86E6FF&}yıldız{\r} elli olur
+Dialogue: 0,0:00:55.96,0:00:56.56,L,,0,0,0,,Aman gökte yıldız {\1c&H2022A4&\3c&H86E6FF&}elli{\r} olur
+Dialogue: 0,0:00:56.56,0:00:57.77,L,,0,0,0,,Aman gökte yıldız elli {\1c&H2022A4&\3c&H86E6FF&}olur{\r}
+Dialogue: 0,0:00:57.94,0:00:58.46,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Haydi{\r} gökte yıldız elli olur
+Dialogue: 0,0:00:58.46,0:00:58.94,L,,0,0,0,,Haydi {\1c&H2022A4&\3c&H86E6FF&}gökte{\r} yıldız elli olur
+Dialogue: 0,0:00:58.94,0:00:59.96,L,,0,0,0,,Haydi gökte {\1c&H2022A4&\3c&H86E6FF&}yıldız{\r} elli olur
+Dialogue: 0,0:00:59.96,0:01:00.56,L,,0,0,0,,Haydi gökte yıldız {\1c&H2022A4&\3c&H86E6FF&}elli{\r} olur
+Dialogue: 0,0:01:00.56,0:01:01.56,L,,0,0,0,,Haydi gökte yıldız elli {\1c&H2022A4&\3c&H86E6FF&}olur{\r}
+Dialogue: 0,0:01:02.50,0:01:03.21,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Ellisi{\r} de belli olur
+Dialogue: 0,0:01:03.21,0:01:03.95,L,,0,0,0,,Ellisi {\1c&H2022A4&\3c&H86E6FF&}de{\r} belli olur
+Dialogue: 0,0:01:03.95,0:01:04.62,L,,0,0,0,,Ellisi de {\1c&H2022A4&\3c&H86E6FF&}belli{\r} olur
+Dialogue: 0,0:01:04.62,0:01:06.00,L,,0,0,0,,Ellisi de belli {\1c&H2022A4&\3c&H86E6FF&}olur{\r}
+Dialogue: 0,0:01:06.00,0:01:06.45,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Aman{\r} ellisi de belli olur
+Dialogue: 0,0:01:06.45,0:01:07.21,L,,0,0,0,,Aman {\1c&H2022A4&\3c&H86E6FF&}ellisi{\r} de belli olur
+Dialogue: 0,0:01:07.21,0:01:07.95,L,,0,0,0,,Aman ellisi {\1c&H2022A4&\3c&H86E6FF&}de{\r} belli olur
+Dialogue: 0,0:01:07.95,0:01:08.62,L,,0,0,0,,Aman ellisi de {\1c&H2022A4&\3c&H86E6FF&}belli{\r} olur
+Dialogue: 0,0:01:08.62,0:01:09.79,L,,0,0,0,,Aman ellisi de belli {\1c&H2022A4&\3c&H86E6FF&}olur{\r}
+Dialogue: 0,0:01:09.94,0:01:10.44,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Haydi{\r} sevilecek güzelin
+Dialogue: 0,0:01:10.44,0:01:11.92,L,,0,0,0,,Haydi {\1c&H2022A4&\3c&H86E6FF&}sevilecek{\r} güzelin
+Dialogue: 0,0:01:11.92,0:01:13.76,L,,0,0,0,,Haydi sevilecek {\1c&H2022A4&\3c&H86E6FF&}güzelin{\r}
+Dialogue: 0,0:01:14.00,0:01:14.42,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Aman{\r} sevilecek güzelin
+Dialogue: 0,0:01:14.42,0:01:15.92,L,,0,0,0,,Aman {\1c&H2022A4&\3c&H86E6FF&}sevilecek{\r} güzelin
+Dialogue: 0,0:01:15.92,0:01:17.57,L,,0,0,0,,Aman sevilecek {\1c&H2022A4&\3c&H86E6FF&}güzelin{\r}
+Dialogue: 0,0:01:18.47,0:01:19.92,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Gözlerinden{\r} belli olur
+Dialogue: 0,0:01:19.92,0:01:20.62,L,,0,0,0,,Gözlerinden {\1c&H2022A4&\3c&H86E6FF&}belli{\r} olur
+Dialogue: 0,0:01:20.62,0:01:22.00,L,,0,0,0,,Gözlerinden belli {\1c&H2022A4&\3c&H86E6FF&}olur{\r}
+Dialogue: 0,0:01:22.00,0:01:22.42,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Aman{\r} gözlerinden belli olur
+Dialogue: 0,0:01:22.42,0:01:23.92,L,,0,0,0,,Aman {\1c&H2022A4&\3c&H86E6FF&}gözlerinden{\r} belli olur
+Dialogue: 0,0:01:23.92,0:01:24.62,L,,0,0,0,,Aman gözlerinden {\1c&H2022A4&\3c&H86E6FF&}belli{\r} olur
+Dialogue: 0,0:01:24.62,0:01:25.78,L,,0,0,0,,Aman gözlerinden belli {\1c&H2022A4&\3c&H86E6FF&}olur{\r}
+Dialogue: 0,0:01:25.93,0:01:26.71,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Fidayda{\r} da Ankaralım, fidayda
+Dialogue: 0,0:01:26.71,0:01:27.00,L,,0,0,0,,Fidayda {\1c&H2022A4&\3c&H86E6FF&}da{\r} Ankaralım, fidayda
+Dialogue: 0,0:01:27.00,0:01:27.92,L,,0,0,0,,Fidayda da {\1c&H2022A4&\3c&H86E6FF&}Ankaralım,{\r} fidayda
+Dialogue: 0,0:01:27.92,0:01:29.79,L,,0,0,0,,Fidayda da Ankaralım, {\1c&H2022A4&\3c&H86E6FF&}fidayda{\r}
+Dialogue: 0,0:01:29.97,0:01:30.71,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Gitti{\r} de gelmedi, ne fayda
+Dialogue: 0,0:01:30.71,0:01:30.94,L,,0,0,0,,Gitti {\1c&H2022A4&\3c&H86E6FF&}de{\r} gelmedi, ne fayda
+Dialogue: 0,0:01:30.94,0:01:31.94,L,,0,0,0,,Gitti de {\1c&H2022A4&\3c&H86E6FF&}gelmedi,{\r} ne fayda
+Dialogue: 0,0:01:31.94,0:01:32.25,L,,0,0,0,,Gitti de gelmedi, {\1c&H2022A4&\3c&H86E6FF&}ne{\r} fayda
+Dialogue: 0,0:01:32.25,0:01:33.97,L,,0,0,0,,Gitti de gelmedi, ne {\1c&H2022A4&\3c&H86E6FF&}fayda{\r}
+Dialogue: 0,0:01:33.97,0:01:34.71,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Başını{\r} da yesin anam, bu sevda
+Dialogue: 0,0:01:34.71,0:01:34.95,L,,0,0,0,,Başını {\1c&H2022A4&\3c&H86E6FF&}da{\r} yesin anam, bu sevda
+Dialogue: 0,0:01:34.95,0:01:35.45,L,,0,0,0,,Başını da {\1c&H2022A4&\3c&H86E6FF&}yesin{\r} anam, bu sevda
+Dialogue: 0,0:01:35.45,0:01:35.92,L,,0,0,0,,Başını da yesin {\1c&H2022A4&\3c&H86E6FF&}anam,{\r} bu sevda
+Dialogue: 0,0:01:35.92,0:01:36.19,L,,0,0,0,,Başını da yesin anam, {\1c&H2022A4&\3c&H86E6FF&}bu{\r} sevda
+Dialogue: 0,0:01:36.19,0:01:37.81,L,,0,0,0,,Başını da yesin anam, bu {\1c&H2022A4&\3c&H86E6FF&}sevda{\r}
+Dialogue: 0,0:01:38.00,0:01:38.67,L,,0,0,0,,{\1c&H2022A4&\3c&H86E6FF&}Ayrılık{\r} var, ölüm var, ne fayda
+Dialogue: 0,0:01:38.67,0:01:38.92,L,,0,0,0,,Ayrılık {\1c&H2022A4&\3c&H86E6FF&}var,{\r} ölüm var, ne fayda
+Dialogue: 0,0:01:38.92,0:01:39.42,L,,0,0,0,,Ayrılık var, {\1c&H2022A4&\3c&H86E6FF&}ölüm{\r} var, ne fayda
+Dialogue: 0,0:01:39.42,0:01:39.92,L,,0,0,0,,Ayrılık var, ölüm {\1c&H2022A4&\3c&H86E6FF&}var,{\r} ne fayda
+Dialogue: 0,0:01:39.92,0:01:40.19,L,,0,0,0,,Ayrılık var, ölüm var, {\1c&H2022A4&\3c&H86E6FF&}ne{\r} fayda
+Dialogue: 0,0:01:40.19,0:01:41.84,L,,0,0,0,,Ayrılık var, ölüm var, ne {\1c&H2022A4&\3c&H86E6FF&}fayda{\r}
