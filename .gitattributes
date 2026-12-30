@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.flac binary
+*.dat binary
+*.gif binary
+*.jpg binary
+*.mp4 binary
+*.srt whitespace=-blank-at-eof

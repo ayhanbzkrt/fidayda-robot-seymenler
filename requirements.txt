@@ -1,0 +1,5 @@
+espeakng-loader==0.2.4
+numpy==2.6.0
+pyworld==0.3.5
+scipy==1.18.1
+setuptools==80.10.2
